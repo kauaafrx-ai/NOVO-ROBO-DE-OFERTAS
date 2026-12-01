@@ -1,0 +1,36 @@
+ROBO DE OFERTAS — VERSÃO NUVEM (BELEZA FEMININA)
+
+Esta versão foi preparada para começar com a Shopee e postar em um canal Telegram.
+O GitHub Actions executa automaticamente sem seu computador ligado.
+
+O QUE ESTÁ PRONTO
+- Nicho inicial: beleza feminina / cuidados pessoais.
+- Busca por termos de skincare, maquiagem, perfumes femininos, cabelo e higiene feminina.
+- Filtro de palavras obrigatórias (só aceita títulos que contenham um termo do nicho).
+- Bloqueio de termos indesejados.
+- Desconto mínimo configurado em 25%.
+- No máximo 2 posts por ciclo, uma vez por hora.
+- Janela de postagem: 08h às 23h (horário de Brasília).
+- Anti-repetição por 7 dias usando banco SQLite salvo no repositório.
+- Shopee ativa; outras plataformas desligadas na versão cloud inicial.
+
+O QUE VOCÊ PRECISA CONFIGURAR
+1. Subir os arquivos deste ZIP no repositório GitHub (Add file > Upload files).
+2. Em Settings > Secrets and variables > Actions > New repository secret, criar:
+   TELEGRAM_BOT_TOKEN
+   TELEGRAM_CHAT_ID
+   SHOPEE_APP_ID
+   SHOPEE_APP_SECRET
+3. Bot precisa ser administrador do canal Telegram com permissão para publicar.
+4. Actions > selecionar "Robô de Ofertas — Beleza Feminina" > Run workflow para teste manual.
+5. Depois de confirmar o teste, o agendamento automático roda dentro da janela prevista.
+
+OBSERVAÇÕES IMPORTANTES
+- A API de afiliados Shopee exige credenciais/aprovação. Sem credenciais o job não coleta.
+- O histórico é salvo como commit no repositório após a execução.
+- O workflow precisa da permissão Contents: Read and write.
+- GitHub Actions pode atrasar tarefas cron; não garante execução exatamente no minuto marcado.
+- Esta primeira versão cloud não usa Mercado Livre, Amazon ou AliExpress.
+- Não publique tokens/chaves em arquivos, mensagens ou commits.
+- A Shopee pode retornar ofertas sem desconto confiável; filtro utiliza os dados retornados pela API.
+- O preço pode mudar depois do post; inclua aviso de afiliado na descrição do canal.

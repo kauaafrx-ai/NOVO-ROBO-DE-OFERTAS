@@ -1,0 +1,82 @@
+geral:
+  intervalo_minutos: 60
+  max_posts_por_ciclo: 2
+  espacamento_segundos: 2
+  nao_repetir_dias: 7
+  horario_ativo: 08:00-23:00
+filtros:
+  desconto_minimo: 25
+  preco_minimo: 0
+  preco_maximo: 0
+  palavras_bloqueadas:
+  - masculino
+  - homem
+  - barba
+  - barbeador masculino
+  - suplemento
+  - whey
+  - creatina
+  - produto infantil
+  - fralda
+  - acessório automotivo
+  - unissex masculino
+  palavras_obrigatorias:
+  - skincare
+  - protetor solar
+  - hidratante facial
+  - sérum
+  - serum
+  - limpeza facial
+  - maquiagem
+  - batom
+  - base facial
+  - corretivo
+  - blush
+  - máscara de cílios
+  - mascara de cilios
+  - perfume feminino
+  - perfume
+  - body splash
+  - creme corporal
+  - esfoliante
+  - demaquilante
+  - shampoo
+  - condicionador
+  - cabelo feminino
+  - escova cabelo
+  - unha
+  - ' esmalte'
+  - depilação
+  - higiene feminina
+  - absorvente
+  - necessaire
+fontes:
+  mercadolivre:
+    ativa: false
+    paginas: 1
+    categorias: {}
+  amazon:
+    ativa: false
+    paginas: 1
+    requisicoes_por_ciclo: 1
+    departamentos: {}
+    buscas: []
+  shopee:
+    ativa: true
+    limite: 40
+    buscas:
+    - skincare
+    - protetor solar facial
+    - hidratante facial
+    - sérum facial
+    - maquiagem
+    - perfume feminino
+    - body splash
+    - creme corporal
+    - demaquilante
+    - esmalte
+    - higiene feminina
+  aliexpress:
+    ativa: false
+    limite: 30
+    buscas: []
